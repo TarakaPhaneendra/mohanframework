@@ -5,23 +5,17 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
+
+import baseTest.BaseTest;
 import pageClasses.HomePage;
 import pageClasses.RegistrationPage;
 
 import java.time.Duration;
 
-public class RegistrationScripts {
-    public WebDriver driver;
+public class RegistrationScripts extends BaseTest{
+  //  public WebDriver driver;
 
-    @BeforeClass
-    public  void setUP(){
-        driver = new ChromeDriver();
-        driver.manage().deleteAllCookies();
-        driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
-        driver.get("https://tutorialsninja.com/demo/");
-        driver.manage().window().maximize();
-    }
+   
 
     @Test
     public void doRegistration(){
@@ -41,8 +35,5 @@ public class RegistrationScripts {
         RegistrationPageObj.clickOnContinue();
     }
 
-    @AfterClass
-    public void tearDown(){
-        driver.quit();
-    }
+  
 }
