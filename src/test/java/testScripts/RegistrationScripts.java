@@ -1,16 +1,13 @@
 package testScripts;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.testng.annotations.AfterClass;
-import org.testng.annotations.BeforeClass;
+
 import org.testng.annotations.Test;
 
 import baseTest.BaseTest;
 import pageClasses.HomePage;
 import pageClasses.RegistrationPage;
 
-import java.time.Duration;
+
 
 public class RegistrationScripts extends BaseTest{
   //  public WebDriver driver;
@@ -20,10 +17,13 @@ public class RegistrationScripts extends BaseTest{
     @Test
     public void doRegistration(){
 
+    	logger.info("Execution of doRegistration test script started");
+    	
         HomePage HomePageObj = new HomePage(driver);
         HomePageObj.clickMyAccountTab();
+        logger.info("clicked on my account tab");
         HomePageObj.clickOnRegisterLink();
-
+        logger.info("clickOnRegisterLink");
         RegistrationPage RegistrationPageObj = new RegistrationPage(driver);
 
         RegistrationPageObj.setFirstName("Mohan");
@@ -32,6 +32,9 @@ public class RegistrationScripts extends BaseTest{
         RegistrationPageObj.setTelephone("12345");
         RegistrationPageObj.setPassword("Push12345");
         RegistrationPageObj.setConfirmPwd("Push12345");
+        
+        logger.info("Entered all the mandatory fields");
+        
         RegistrationPageObj.clickOnContinue();
     }
 

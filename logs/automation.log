@@ -1,0 +1,4 @@
+2025-11-05 03:54:24 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-05 03:54:24 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-05 03:54:24 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-05 03:54:25 INFO  RegistrationScripts:36 - Entered all the mandatory fields
