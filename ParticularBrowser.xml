@@ -4,6 +4,7 @@
 	<test verbose="2"  preserve-order="true" name="Regression">
 
 		<parameter name="browser" value="chrome"></parameter>
+		<parameter name="environment" value="Test"></parameter>
 
 		<classes>
 

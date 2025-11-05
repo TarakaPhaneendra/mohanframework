@@ -4,6 +4,7 @@
 	<test verbose="2"  preserve-order="true" name="Regression_chrome">
 
 		<parameter name="browser" value="chrome"></parameter>
+		<parameter name="environment" value="Test"></parameter>
 
 		<classes>
 
@@ -18,6 +19,7 @@
 	<test verbose="2"  preserve-order="true" name="Regression_edge">
 
 		<parameter name="browser" value="edge"></parameter>
+		<parameter name="environment" value="Test"></parameter>
 
 		<classes>
 
@@ -33,6 +35,7 @@
 	<test verbose="2"  preserve-order="true" name="Regression_firefox">
 
 		<parameter name="browser" value="firefox"></parameter>
+		<parameter name="environment" value="Test"></parameter>
 
 		<classes>
 
