@@ -20,6 +20,9 @@ super(driver);
 @FindBy(xpath ="//a[text()='Register']")
   private   WebElement registerLink;
 
+@FindBy(xpath ="//a[text()='Login']")
+private   WebElement loginButton;
+
     //methods
     public void clickMyAccountTab(){
         myAccountTab.click();
@@ -28,4 +31,9 @@ super(driver);
     public void clickOnRegisterLink(){
         registerLink.click();
     }
+    
+    public void clickOnLoginLink(){
+        loginButton.click();
+    }
+    
 }
