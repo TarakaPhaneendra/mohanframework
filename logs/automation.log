@@ -1,1 +1,12 @@
-2025-11-06 06:20:49 INFO  LoginScripts:16 - Starting login Test
+2025-11-10 05:21:15 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-10 05:21:16 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-10 05:21:17 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-10 05:21:17 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-10 05:21:32 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-10 05:21:48 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-10 05:22:03 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-10 05:22:18 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-10 05:22:34 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-10 05:22:49 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-10 05:22:50 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-10 05:22:50 INFO  LoginDataDrivenTest:45 - Validation is failed

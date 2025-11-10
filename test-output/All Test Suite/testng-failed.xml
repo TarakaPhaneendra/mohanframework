@@ -5,13 +5,13 @@
     <parameter name="environment" value="Test"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testScripts.RegistrationScripts">
+      <class name="testScripts.LoginDataDrivenTest">
         <methods>
-          <include name="doRegistration"/>
           <include name="setUP"/>
           <include name="tearDown"/>
+          <include name="performLoginWithDifferentData" invocation-numbers="1 2 3"/>
         </methods>
-      </class> <!-- testScripts.RegistrationScripts -->
+      </class> <!-- testScripts.LoginDataDrivenTest -->
     </classes>
   </test> <!-- Regression(failed) -->
 </suite> <!-- Failed suite [All Test Suite] -->

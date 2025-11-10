@@ -20,6 +20,10 @@ public class LandingPage extends BasePage{
 	private WebElement myAccountText;
 	
 
+	@FindBy(xpath ="//a[text()='Logout'    and @class='list-group-item']")
+	private WebElement logoutLink;
+	
+	
 	//methods
 	public boolean isLandingPageIsDisplayed() {
 		
@@ -30,4 +34,9 @@ public class LandingPage extends BasePage{
 			return false;
 		}
 	}
+	
+	public void performLogout() {
+		
+		logoutLink.click();
+		}
 }
