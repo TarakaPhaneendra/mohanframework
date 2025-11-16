@@ -1,12 +1,214 @@
-2025-11-10 05:21:15 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
-2025-11-10 05:21:16 INFO  LoginDataDrivenTest:31 - logged in successfully
-2025-11-10 05:21:17 INFO  LoginDataDrivenTest:45 - Validation is failed
-2025-11-10 05:21:17 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
-2025-11-10 05:21:32 INFO  LoginDataDrivenTest:31 - logged in successfully
-2025-11-10 05:21:48 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
-2025-11-10 05:22:03 INFO  LoginDataDrivenTest:31 - logged in successfully
-2025-11-10 05:22:18 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
-2025-11-10 05:22:34 INFO  LoginDataDrivenTest:31 - logged in successfully
-2025-11-10 05:22:49 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
-2025-11-10 05:22:50 INFO  LoginDataDrivenTest:31 - logged in successfully
-2025-11-10 05:22:50 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:08:29 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:08:30 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:08:30 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:08:32 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:08:34 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:08:34 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:08:37 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:08:38 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:08:38 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:09:06 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:09:07 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:09:07 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:09:09 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:09:10 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:09:11 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:09:14 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:09:14 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:09:14 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:09:33 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:09:48 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:10:04 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:10:19 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:10:35 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:10:50 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:10:53 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:10:54 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:12:20 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:12:22 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:12:22 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:12:22 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:12:39 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:12:54 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:13:10 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:13:25 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:13:41 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:13:56 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:13:57 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:13:57 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:13:59 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:14:03 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:14:03 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:14:03 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:14:04 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:20:17 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:20:20 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:20:20 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:20:20 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:20:37 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:20:52 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:21:08 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:21:23 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:21:39 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:21:54 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:21:59 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:22:00 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:22:03 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:22:10 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:22:10 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:22:15 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:22:16 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:25:57 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:25:59 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:25:59 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:25:59 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:26:17 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:26:32 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:26:47 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:27:02 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:27:36 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:27:51 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:27:53 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:28:04 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:28:07 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:28:14 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:28:15 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:28:15 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:28:17 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:35:03 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:35:08 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:35:09 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:35:09 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:35:25 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:35:41 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:35:56 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:36:11 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:36:27 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:36:42 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:36:43 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:36:43 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:36:46 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:36:51 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:36:51 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:36:51 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:36:53 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:39:11 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:39:12 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:39:12 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:39:13 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:39:17 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:39:17 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:39:17 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:39:18 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:39:22 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:39:23 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:39:23 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:39:23 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:40:25 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:40:27 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:40:28 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:40:28 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:40:44 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:40:59 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:41:15 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:41:30 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:41:46 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:42:01 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:42:02 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:42:02 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:42:05 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:42:09 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:42:09 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:42:10 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:42:11 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:44:39 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:50:26 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:50:26 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:50:27 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:50:28 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 20:51:43 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:51:45 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:51:45 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:51:45 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:52:03 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:52:18 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:52:33 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:52:48 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:53:04 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:53:19 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 20:53:20 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 20:53:21 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 20:53:55 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 20:53:59 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 20:54:00 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 20:54:00 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 20:54:02 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:05:19 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:05:19 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:05:20 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:05:21 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:11:50 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:11:52 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:11:53 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 21:11:53 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:12:10 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:12:25 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:12:41 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:12:56 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:13:11 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:13:26 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:13:27 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:13:28 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 21:26:57 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 21:27:47 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:27:51 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:27:52 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 21:27:52 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:28:07 INFO  LoginDataDrivenTest:34 - Not successfully logged in
+2025-11-16 21:28:07 INFO  LoginDataDrivenTest:43 - Validation is passed
+2025-11-16 21:28:07 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:28:23 INFO  LoginDataDrivenTest:34 - Not successfully logged in
+2025-11-16 21:28:23 INFO  LoginDataDrivenTest:43 - Validation is passed
+2025-11-16 21:28:23 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:28:41 INFO  LoginDataDrivenTest:34 - Not successfully logged in
+2025-11-16 21:28:41 INFO  LoginDataDrivenTest:43 - Validation is passed
+2025-11-16 21:28:41 INFO  LoginDataDrivenTest:17 - Starting performLoginWithDifferentData script
+2025-11-16 21:28:42 INFO  LoginDataDrivenTest:31 - logged in successfully
+2025-11-16 21:28:42 INFO  LoginDataDrivenTest:45 - Validation is failed
+2025-11-16 21:29:06 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:06 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:07 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:08 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:29:14 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:14 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:15 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:15 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:29:20 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:20 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:20 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:21 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:29:36 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:36 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:37 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:37 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:38 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:38 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:39 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:29:40 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:29:43 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:29:43 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:29:44 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:29:44 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:30:43 INFO  LoginScripts:16 - Starting login Test
+2025-11-16 21:31:16 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:31:16 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:31:16 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:31:18 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:32:01 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:32:02 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:32:02 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:32:03 INFO  RegistrationScripts:36 - Entered all the mandatory fields
+2025-11-16 21:43:17 INFO  RegistrationScripts:20 - Execution of doRegistration test script started
+2025-11-16 21:43:17 INFO  RegistrationScripts:24 - clicked on my account tab
+2025-11-16 21:43:17 INFO  RegistrationScripts:26 - clickOnRegisterLink
+2025-11-16 21:43:17 INFO  RegistrationScripts:36 - Entered all the mandatory fields

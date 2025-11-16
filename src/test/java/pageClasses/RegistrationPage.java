@@ -11,6 +11,7 @@ public class RegistrationPage extends BasePage {
     //constructor
     public RegistrationPage(WebDriver driver){
        super(driver);
+     
     }
 
     //locator
@@ -49,7 +50,7 @@ public class RegistrationPage extends BasePage {
     }
 
     public void setEmail(String email){
-        firstnameInput.sendKeys(email);
+        emailInput.sendKeys(email);
     }
 
     public void setTelephone(String telephone){

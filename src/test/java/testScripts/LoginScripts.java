@@ -10,7 +10,7 @@ import pageClasses.LoginPage;
 
 public class LoginScripts extends BaseTest{
 
-@Test
+@Test(groups= {"Sanity","Regression"})
 public void loginValidation() {
 	
 	logger.info("Starting login Test");

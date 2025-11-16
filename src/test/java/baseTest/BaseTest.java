@@ -9,7 +9,9 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Parameters;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -17,12 +19,13 @@ import org.openqa.selenium.*;
 
 public class BaseTest {
 public	WebDriver driver;
+
 public Logger logger;
 public Properties propObj = new Properties();
 //public Properties propObj;
 
 
-    @BeforeClass
+   @BeforeClass(alwaysRun = true)
     
     @Parameters({"browser","environment"})
     public  void setUP(String browser, String env) throws Exception{
@@ -34,7 +37,7 @@ public Properties propObj = new Properties();
     	propObj.load(file);    	
     	
     	//creation of log4j2
-    	logger = LogManager.getLogger(this.getClass());
+ 	logger = LogManager.getLogger(this.getClass());
     	
     	System.out.println("Execution on "+env+"  environement");
     	

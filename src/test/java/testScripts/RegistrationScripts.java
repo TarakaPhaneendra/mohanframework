@@ -14,7 +14,7 @@ public class RegistrationScripts extends BaseTest{
 
    
 
-    @Test
+    @Test(groups= {"Regression","Smoke"})
     public void doRegistration(){
 
     	logger.info("Execution of doRegistration test script started");
@@ -26,12 +26,12 @@ public class RegistrationScripts extends BaseTest{
         logger.info("clickOnRegisterLink");
         RegistrationPage RegistrationPageObj = new RegistrationPage(driver);
 
-        RegistrationPageObj.setFirstName("Mohan");
-        RegistrationPageObj.setLastName("Dev");
-        RegistrationPageObj.setEmail("Nani123@gmail.com");
+        RegistrationPageObj.setFirstName("Ande");
+        RegistrationPageObj.setLastName("Taraka Phaneendra");
+        RegistrationPageObj.setEmail("1234taraka@gmail.com");
         RegistrationPageObj.setTelephone("12345");
-        RegistrationPageObj.setPassword("Push12345");
-        RegistrationPageObj.setConfirmPwd("Push12345");
+        RegistrationPageObj.setPassword("1234Tarak@");
+        RegistrationPageObj.setConfirmPwd("1234Tarak@");
         
         logger.info("Entered all the mandatory fields");
         

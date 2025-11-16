@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="environment" value="Test"/>
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="E:\Users\pavan\eclipse-workspace\new\virtusa.projectname\src\test\java(failed)">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="testScripts.LoginDataDrivenTest">
+        <methods>
+          <include name="setUP"/>
+          <include name="performLoginWithDifferentData" invocation-numbers="1 2 3"/>
+        </methods>
+      </class> <!-- testScripts.LoginDataDrivenTest -->
+    </classes>
+  </test> <!-- E:\Users\pavan\eclipse-workspace\new\virtusa.projectname\src\test\java(failed) -->
+</suite> <!-- Failed suite [Suite] -->

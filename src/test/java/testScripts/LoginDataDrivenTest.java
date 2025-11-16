@@ -11,7 +11,7 @@ import pageClasses.LoginPage;
 public class LoginDataDrivenTest extends BaseTest{
 
 
-@Test(dataProvider = "LoginData", dataProviderClass = DataProviders.class)
+@Test(dataProvider = "LoginData", dataProviderClass = DataProviders.class,groups= {"P1","Sanity","Regression","Login"})
 public void performLoginWithDifferentData(String username, String pwd, String expectedCase) {
 	
 	logger.info("Starting performLoginWithDifferentData script");
@@ -27,7 +27,7 @@ public void performLoginWithDifferentData(String username, String pwd, String ex
 	LandingPage LandingPageObj = new LandingPage(driver);
 	boolean isLoggedIn = LandingPageObj.isLandingPageIsDisplayed();
 	
-	if(true) {
+	if(isLoggedIn) {
 		logger.info("logged in successfully");
 		LandingPageObj.performLogout();
 	}else {
